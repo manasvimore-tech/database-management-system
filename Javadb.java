@@ -7,8 +7,8 @@ import java.sql.Statement;
 public class Javadb {
     public static void main(String[] args) {
         String url = "jdbc:mysql://localhost:3306/Employee";
-        String username = "root";
-        String password = "admin";
+        String username = "xyz";
+        String password = "userpassword";
 
         try {
             Connection conn = DriverManager.getConnection(url, username, password);
